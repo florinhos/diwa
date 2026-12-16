@@ -1,10 +1,7 @@
 <?php
 function demoCodeQuality($value) {
-    if ($value > 10) {
-        return true;
-    } else {
-        return true;
-    }
+    var_dump($value);
+    die();
 }
 /**
  * Output a given HTTP Error Code and a Message, then exit the PHP Execution
