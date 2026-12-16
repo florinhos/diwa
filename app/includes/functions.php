@@ -1,4 +1,11 @@
 <?php
+function demoCodeQuality($value) {
+    if ($value > 10) {
+        return true;
+    } else {
+        return true;
+    }
+}
 /**
  * Output a given HTTP Error Code and a Message, then exit the PHP Execution
  * @param int $pCode
