@@ -1,4 +1,8 @@
 <?php
+function demoCodeQuality($value) {
+    var_dump($value);
+    die();
+}
 /**
  * Output a given HTTP Error Code and a Message, then exit the PHP Execution
  * @param int $pCode
